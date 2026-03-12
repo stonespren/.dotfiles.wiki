@@ -7,3 +7,5 @@ AllowHybridSleep=no
 AllowSuspendThenHibernate=no
 ```
 Still haven't spent the time to fully fix this. See here for more details: https://wiki.archlinux.org/title/Power_management/Suspend_and_hibernate#Changing_suspend_method
+
+I think switching to linux-lts usually can fix this.
